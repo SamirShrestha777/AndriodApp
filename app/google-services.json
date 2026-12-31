@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "739368967235",
+    "firebase_url": "https://softwarica-c83cc-default-rtdb.firebaseio.com",
+    "project_id": "softwarica-c83cc",
+    "storage_bucket": "softwarica-c83cc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:739368967235:android:316e524cd9bd4379eb08f6",
+        "android_client_info": {
+          "package_name": "com.example.c39b"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGC4IA7O81F2fMDjRqcmivmfnbFtlbBCk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

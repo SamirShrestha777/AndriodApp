@@ -1,5 +1,10 @@
 <resources>
-    <string name="app_name">C39B</string>
+    <string name="app_name">Local Bazaar</string>
     <string name="title_activity_spotify">SpotifyActivity</string>
     <string name="title_activity_login">LoginActivity</string>
+    <string name="title_activity_dashboard_activity.kt">DashboardActivity.kt</string>
+    <string name="title_activity_registration">RegistrationActivity</string>
+    <string name="title_activity_forget_password">ForgetPasswordActivity</string>
+    <string name="title_activity_splash">SplashActivity</string>
+    <string name="title_activity_calculator">CalculatorActivity</string>
 </resources>

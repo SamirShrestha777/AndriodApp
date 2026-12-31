@@ -1,0 +1,38 @@
+name: Build & Publish Unsigned APK
+#on:
+#  push:
+#    tags: [ "v*" ]
+on:
+  push:
+   branches:
+    - main #Triggers when you push to main branch
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up JDK 26
+        uses: actions/setup-java@v3
+        with:
+          java-version: '26'
+          distribution: 'temurin'
+
+      - name: Grant execute permission
+        run: chmod +x gradlew
+
+      - name: Build Release APK
+        run: ./gradlew assembleRelease
+
+      - name: Create Release & Upload APK
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          cp app/build/outputs/apk/release/app-release-unsigned.apk app-$TAG.apk
+          gh release create "$TAG" --generate-notes
+          gh release upload "$TAG" app-$TAG.apk --clobber
